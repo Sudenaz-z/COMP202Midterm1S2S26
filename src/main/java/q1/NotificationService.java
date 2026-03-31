@@ -1,6 +1,6 @@
 package q1;
 
-public class NotificationService {
+public  class NotificationService {
 
     private static NotificationService instance;
 
@@ -10,7 +10,9 @@ public class NotificationService {
 
     public static NotificationService getInstance() {
         // TODO:
-        // Ensure only one instance is created
+      //sure only one instance is created
+
+    // En
        return null;
     }
 

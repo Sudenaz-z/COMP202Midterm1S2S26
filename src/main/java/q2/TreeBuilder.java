@@ -18,6 +18,7 @@ class TreeBuilder {
 
     public TreeBuilder setType(String species, String texture) {
         // TODO: Call the TreeFactory to get the shared TreeModel
+
         // TODO: Assign that model to the internal 'tree' object
         return this;
     }
